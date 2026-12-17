@@ -1,0 +1,14 @@
+Nombre del script ejecutado: 01-cola.batch
+
+Comando utilizado para enviarlo a la cola: tarea=$(sbatch --parsabe 01-cola.sabtch)
+
+Identificador del trabajo: JOBID: 2
+
+Salida obtenida al consultar el estado del trabajo: 
+ JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+                 2  docencia     cola      hpc  R       0:17      1 aula01
+
+Contenido de la salida generada por el trabajo: 
+    Trabajo 2 en codespaces-881582
+    2026-12-17T16:58:06+00:00
+    2026-12-17T17:00:06+00:00
